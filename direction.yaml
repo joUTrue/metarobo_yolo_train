@@ -1,0 +1,9 @@
+# 학습할 이미지 데이터 관련 경로 지정(label 자동 지정)
+train : ./images/train
+val : ./images/val
+test : ./images/test
+#클래스 개수
+nc : 2
+
+#클래스 이름
+names : ['left', 'right']
